@@ -1,0 +1,44 @@
+# 🖥️ Diagnostics HUD et écrans de configuration client
+
+🌐 **Languages**: [[🇺🇸 English|Home]] | [[🇨🇳 简体中文|zh_cn-Home]] | [[🇭🇰 繁體中文|zh_tw-Home]] | [[🇷🇺 Русский|ru_ru-Home]] | [[🇪🇸 Español|es_es-Home]] | [[🇩🇪 Deutsch|de_de-Home]] | [[🇫🇷 Français|fr_fr-Home]] | [[🇧🇷 Português|pt_br-Home]] | [[🇯🇵 日本語|ja_jp-Home]] | [[🇮🇩 Bahasa Indonesia|id_id-Home]] | [[🇰🇷 한국어|ko_kr-Home]]
+
+> 📌 **Clause de non-responsabilité relative au code source** : La documentation de ce Wiki reflète **l'état actuel du code source dans le dépôt**, incluant d'éventuels commits récents non publiés sur CurseForge ou Modrinth.
+
+| Parameter | Specification Details |
+|---|---|
+| **Config File Location** | `.minecraft/config/better-bats.json` |
+| **Config Version** | `1` (`public int configVersion = VERSION`) |
+| **Config Helper API** | `net.dasik.social.api.config.ConfigHelper` |
+| **ModMenu Entrypoint Class** | `net.vanillaoutsider.betterbats.config.ModMenuIntegration` |
+| **Optional Screen Builder** | `net.vanillaoutsider.betterbats.config.ClothConfigScreenHelper` |
+
+> ☕ *Note du développeur*: Si vous appréciez les nuées de chauves-souris en 3D réaliste fertilisant vos cultures avec leur guano, soutenez mon travail sur [Ko-fi](https://ko-fi.com/dasikigaijin) !
+
+---
+
+## ⚙️ Format de configuration (`better-bats.json`)
+
+```json
+{
+  "configVersion": 1,
+  "batSpawnWeight": 30,
+  "batGuanoThreshold": 12000,
+  "batDropGuanoItem": false,
+  "batPhototaxis": true,
+  "batPestControl": true,
+  "batPanicVibrations": true,
+  "batFlocking": true,
+  "batAltitudeCaps": true,
+  "batGeneticsEnabled": true
+}
+```
+
+---
+
+## 🎮 ModMenu et interface graphique
+
+If **Cloth Config** or **YACL v3** is installed alongside **ModMenu**, pressing the Settings icon in ModMenu opens a graphical configuration screen allowing instant slider adjustments with live tooltips.
+
+---
+
+**Next**: [[Règles GameRules dynamiques|fr_fr-Dynamic-GameRules-Reference]] | [[Dépannage et FAQ|fr_fr-Troubleshooting-and-FAQ]]

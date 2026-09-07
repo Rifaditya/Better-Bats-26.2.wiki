@@ -1,0 +1,40 @@
+# 🌱 グアノ生成と農作物自動骨粉施肥システム
+
+🌐 **Languages**: [[🇺🇸 English|Home]] | [[🇨🇳 简体中文|zh_cn-Home]] | [[🇭🇰 繁體中文|zh_tw-Home]] | [[🇷🇺 Русский|ru_ru-Home]] | [[🇪🇸 Español|es_es-Home]] | [[🇩🇪 Deutsch|de_de-Home]] | [[🇫🇷 Français|fr_fr-Home]] | [[🇧🇷 Português|pt_br-Home]] | [[🇯🇵 日本語|ja_jp-Home]] | [[🇮🇩 Bahasa Indonesia|id_id-Home]] | [[🇰🇷 한국어|ko_kr-Home]]
+
+> 📌 **リポジトリソースコードに関する免責事項**: 本Wikiドキュメントは**リポジトリの最新ソースコード状態**を反映しており、CurseForgeやModrinthで公開されているリリース版に含まれない開発中機能を含む場合があります。
+
+| Parameter | Specification Details |
+|---|---|
+| **NBT Persistence Tag** | `betterbats:guano_ticks` (Integer) |
+| **Default Timer Threshold** | `12000 ticks` ($600\text{ seconds} / 10\text{ minutes}$) |
+| **Speed GameRule Key** | `better-bats:bat_guano_threshold` |
+| **Item Drop GameRule Key** | `better-bats:bat_drop_guano_item` (Default: `false`) |
+| **Crop Target Interface** | `net.minecraft.world.level.block.BonemealableBlock` |
+| **Farmland Search Depth** | Up to `20 blocks` vertically below roost position |
+| **Fertilizer Particles** | `HAPPY_VILLAGER` (Success) / `MYCELIUM` (Soil drop) |
+| **Item Entity Drop** | `minecraft:bone_meal` (When item drop enabled) |
+
+> ☕ *個人開発者ノート*: 3D BOIDsによるコウモリのリアルな群飛やグアノによる作物施肥を気に入っていただけたら、ぜひ [Ko-fi](https://ko-fi.com/dasikigaijin) でのご支援をお願いします！
+
+---
+
+## ⌛ グアノ蓄積と施肥トリガー
+
+While a bat is roosting (`isResting() == true`), each game tick increments its internal `guano_ticks` counter. Once the counter reaches the threshold specified by `better-bats:bat_guano_threshold`:
+1. A downward raycast checks up to 20 blocks below the bat's position.
+2. If a `BonemealableBlock` (e.g. wheat, carrots, potatoes, beetroots) is detected, bone meal fertilization is applied automatically with green `HAPPY_VILLAGER` sparkles.
+3. If `better-bats:bat_drop_guano_item` is `true`, a physical `minecraft:bone_meal` item drops at the ground coordinate.
+4. The `guano_ticks` counter resets to `0`.
+
+---
+
+## 🌾 作物と農地ブロックの反応
+
+$$\text{Fertilization Interval} = \frac{T_{\text{threshold}}}{20.0} \quad (\text{seconds})$$
+
+Setting `bat_guano_threshold` to a lower value increases the frequency of automatic crop fertilization.
+
+---
+
+**Next**: [[動的ゲームルール一覧表|ja_jp-Dynamic-GameRules-Reference]] | [[コウモリの生態と昼間休息|ja_jp-Bat-Ecology-and-Photophobia]]
