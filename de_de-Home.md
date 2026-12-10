@@ -46,4 +46,4 @@ Willkommen zur offiziellen Dokumentation von **Better Bats**, einer umfassenden 
 
 ## 📜 Urheberrecht & Lizenz
 
-Better Bats is open-source software authored by **Dasik (Rifaditya)** and licensed under the **GNU General Public License v3.0 (GPL-3.0-or-later)**.
+Better Bats is authored by **Dasik (Rifaditya)** and licensed under the **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.
