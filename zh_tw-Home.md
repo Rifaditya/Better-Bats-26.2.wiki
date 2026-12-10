@@ -44,6 +44,6 @@
 
 ---
 
-## 📜 署名與開源協議
+## 📜 署名與授權協議
 
 Better Bats is authored by **Dasik (Rifaditya)** and licensed under the **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.
